@@ -1,5 +1,53 @@
 [
   {
+    "id": "ba348dcd9be0653d",
+    "empresa_id": "cedae",
+    "empresa_nome": "Cedae",
+    "estado": "RJ",
+    "titulo": "Chuva suspende operação da ETA Japeri neste domingo (29/11)",
+    "resumo": "ATUALIZAÇÃO: A operação da ETA Japeri foi retomada às 13h05 deste domingo (29/11).",
+    "link": "https://www.cedae.com.br/noticias/detalhe/chuva-suspende-operacao-da-eta-japeri-neste-domingo-2911/id/1063",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-11-30T23:55:56.481501+00:00"
+  },
+  {
+    "id": "beaa5ca9166d7244",
+    "empresa_id": "cedae",
+    "empresa_nome": "Cedae",
+    "estado": "RJ",
+    "titulo": "Chuva reduz produção de água na ETA Guandu nesta quinta-feira (26/11)",
+    "resumo": "ATUALIZAÇÃO: A ETA Guandu voltou a operar com 100% da capacidade às 6h55 desta sexta-feira (27/11).",
+    "link": "https://www.cedae.com.br/noticias/detalhe/chuva-reduz-producao-de-agua-na-eta-guandu-nesta-quinta-feira-2611/id/1058",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-11-30T23:55:56.481669+00:00"
+  },
+  {
+    "id": "228c014b027e70f5",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "Portas Abertas leva educação ambiental para estudantes de Porto Ferreira",
+    "resumo": "O programa Portas Abertas, iniciativa de educação ambiental da BRK, concessionária responsável pelos serviços de água e esgoto em Porto Ferreira, recebeu 101 estudantes do município nos dias 16 e 17 de novembro. Ao todo, foram realizadas quatro visitas monitoradas à Estação de Tr",
+    "link": "https://www.brkambiental.com.br/porto-ferreira/portas-abertas-leva-educacao-ambiental-para-estudantes-de-porto-ferreira-1",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-01T00:00:30.077885+00:00"
+  },
+  {
+    "id": "c1b8114d65757e21",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "Fio dental vai para a lixeira: BRK orientou alunos de Aparecida no Dia Mundial do Banheiro",
+    "resumo": "O fio dental usado na higiene bucal deve ir para a lixeira. Essa foi uma das orientações que os alunos da Escola Municipal Camila Scaliz Figueiredo, em Aparecida de Goiânia, receberam na quinta-feira (19), durante uma ação do Projeto Rede do Bem. A BRK, subdelegada da Saneago par",
+    "link": "https://www.brkambiental.com.br/goias/aparecida-de-goiania/fio-dental-vai-para-a-lixeira-brk-orientou-alunos-de-aparecida-no-dia-mundial-do-banheiro",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-01T00:00:30.078072+00:00"
+  },
+  {
     "id": "ae3ec441f524afd9",
     "empresa_id": "cedae",
     "empresa_nome": "Cedae",
