@@ -1,5 +1,53 @@
 [
   {
+    "id": "64a244f6a1f5aec7",
+    "empresa_id": "cedae",
+    "empresa_nome": "Cedae",
+    "estado": "RJ",
+    "titulo": "Cedae lança nova Política de Patrocínios com 60% dos recursos por chamamento público",
+    "resumo": "A Cedae lançou, nesta quinta-feira (17/12), no Museu da Imagem e do Som (MIS), em Copacabana, a nova Política de Patrocínios da Companhia. As novas regras estabelecem o chamamento público como procedimento padrão para a seleção de projetos, com 60% do orçamento anual de publicida",
+    "link": "https://www.cedae.com.br/noticias/detalhe/cedae-lanca-nova-politica-de-patrocinios-com-60-dos-recursos-por-chamamento-publico/id/1101",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-21T20:04:07.368733+00:00"
+  },
+  {
+    "id": "baeb4c4cb5fdeb5f",
+    "empresa_id": "compesa",
+    "empresa_nome": "Compesa",
+    "estado": "PE",
+    "titulo": "ADUTORA DE NEGREIROS AVANÇA NO ARARIPE E VAI BENEFICIAR 420 MIL PESSOAS",
+    "resumo": "Com investimento de R$ 300 milhões, obra do Governo do Estado, com gestão da Compesa, vai beneficiar cerca de 420 mil pessoas e previsão de entrega para até o segundo semestre de 2027",
+    "link": "https://servicos.compesa.com.br/adutora-de-negreiros-avanca-no-araripe-e-vai-beneficiar-420-mil-pessoas/",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-21T20:06:46.649194+00:00"
+  },
+  {
+    "id": "39b0c212bd7681e0",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "BRK Informa - 17 de dezembro de 2026",
+    "resumo": "ETA Niquim, em Marechal Deodoro, está com vazão reduzida devido à falha eletromecânica",
+    "link": "https://www.brkambiental.com.br/alagoas/atalaia/brk-informa-17-de-dezembro-de-2026",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-21T20:08:55.926950+00:00"
+  },
+  {
+    "id": "6b9f11f358b4ec89",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "BRK avança com obras de pavimentação na Rua Miguel Barbará, em Uruguaiana",
+    "resumo": "A BRK, concessionária responsável pelos serviços públicos de abastecimento de água e esgotamento sanitário de Uruguaiana, iniciou em outubro mais uma etapa de melhorias na infraestrutura viária do município. A nova frente de pavimentação contempla a Rua Miguel Barbará, com início",
+    "link": "https://www.brkambiental.com.br/uruguaiana/brk-avanca-com-obras-de-pavimentacao-na-rua-miguel-barbara-em-uruguaiana",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-21T20:08:55.927030+00:00"
+  },
+  {
     "id": "b6a5538b2929cc04",
     "empresa_id": "cedae",
     "empresa_nome": "Cedae",
