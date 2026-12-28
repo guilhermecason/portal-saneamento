@@ -1,5 +1,65 @@
 [
   {
+    "id": "fcf435bab9cda940",
+    "empresa_id": "cedae",
+    "empresa_nome": "Cedae",
+    "estado": "RJ",
+    "titulo": "Cedae lança pacote de investimentos de mais de R$ 140 milhões para implantação de sistemas de esgotamento sanitário em Mangaratiba",
+    "resumo": "A Cedae assinou, nesta segunda-feira (28/12), o termo de compromisso para a implantação de sistemas de esgotamento sanitário em Mangaratiba, na Costa Verde. Com mais de R$ 140 milhões em investimentos, os projetos contemplam obras no bairro do Saco e em Praia Grande, beneficiando",
+    "link": "https://www.cedae.com.br/noticias/detalhe/cedae-lanca-pacote-de-investimentos-de-mais-de-r-140-milhoes-para-implantacao-de-sistemas-de-esgotamento-sanitario-em-mangaratiba/id/1121",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-28T21:24:58.270397+00:00"
+  },
+  {
+    "id": "08200209a301b0a2",
+    "empresa_id": "cedae",
+    "empresa_nome": "Cedae",
+    "estado": "RJ",
+    "titulo": "Instabilidade na rede elétrica reduz operação da ETA Japeri",
+    "resumo": "ATUALIZAÇÃO: A operação da ETA Japeri foi normalizada às 23h52 deste sábado (26/12).",
+    "link": "https://www.cedae.com.br/noticias/detalhe/instabilidade-na-rede-eletrica-reduz-operacao-da-eta-japeri/id/1118",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-28T21:24:58.270554+00:00"
+  },
+  {
+    "id": "37fd2559aa867e0c",
+    "empresa_id": "compesa",
+    "empresa_nome": "Compesa",
+    "estado": "PE",
+    "titulo": "OBRA DE ESGOTO DE PORTO DE GALINHAS CHEGA A 95% E VAI BENEFICIAR MORADORES E TURISTAS",
+    "resumo": "Executado pela Compesa, obra do Governo de Pernambuco vai beneficiar 19 mil moradores e mais de 1,2 milhão de visitantes",
+    "link": "https://servicos.compesa.com.br/obra-de-esgoto-de-porto-de-galinhas-chega-a-95-e-vai-beneficiar-moradores-e-turistas/",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-28T21:27:39.606053+00:00"
+  },
+  {
+    "id": "a18103be1fad52e5",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "BRK Informa - 26 de dezembro de 2026",
+    "resumo": "ETA Jarbas Oiticica, em Rio Largo, está com vazão reduzida devido à recuperação de nível do reservatório da ETA",
+    "link": "https://www.brkambiental.com.br/alagoas/atalaia/brk-informa-26-de-dezembro-de-2026",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-28T21:29:18.321478+00:00"
+  },
+  {
+    "id": "771f9ae1a5df7252",
+    "empresa_id": "brk",
+    "empresa_nome": "BRK Ambiental",
+    "estado": "Nacional (privada)",
+    "titulo": "Alto consumo e temperaturas elevadas afetam níveis de reservatórios da cidade neste domingo (27)",
+    "resumo": "A BRK, concessionária responsável pelos serviços de água e esgoto em Sumaré, informa que os bairros das regiões Central, Picerno, Nova Veneza, Área Cura e Matão podem ter oscilações no abastecimento de água neste domingo, dia 27, por conta do alto consumo e das temperaturas eleva",
+    "link": "https://www.brkambiental.com.br/sumare/alto-consumo-e-temperaturas-elevadas-afetam-niveis-de-reservatorios-da-cidade-neste-domingo-27",
+    "data_publicada": "",
+    "status": "em_operacao",
+    "coletado_em": "2026-12-28T21:29:18.321775+00:00"
+  },
+  {
     "id": "64a244f6a1f5aec7",
     "empresa_id": "cedae",
     "empresa_nome": "Cedae",
